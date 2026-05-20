@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Контакти</title>
+  <link rel="stylesheet" href="../styles/style.css">
+  <script src="../js/main.js" defer></script>
+  <script src="../js/contact.js" defer></script>
+</head>
+<body>
+  <header>
+    <button class="menu-toggle" aria-expanded="false">Меню</button>
+    <nav>
+      <a href="../index.html">Головна</a>
+      <a href="about.html">Про нас</a>
+      <a href="contact.html">Контакти</a>
+    </nav>
+    <button class="theme-toggle">Тема</button>
+  </header>
+
+  <main>
+    <h1>Форма зворотного зв’язку</h1>
+    <form id="contact-form">
+      <input type="text" name="name" placeholder="Ваше ім’я">
+      <input type="email" name="email" placeholder="Ваш email">
+      <textarea name="message" placeholder="Ваше повідомлення..."></textarea>
+      <div class="char-counter">0 символи</div>
+      <div class="error-box"></div>
+      <button type="submit">Відправити</button>
+    </form>
+    <pre class="form-result"></pre>
+  </main>
+
+  <footer>
+    <button class="back-to-top" hidden>Вгору</button>
+    <p>© <span class="year"></span></p>
+  </footer>
+</body>
+</html>

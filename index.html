@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Головна</title>
+  <link rel="stylesheet" href="styles/style.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/contact.js" defer></script>
+</head>
+<body>
+  <header>
+    <button class="menu-toggle" aria-expanded="false">Меню</button>
+    <nav>
+      <a href="index.html">Головна</a>
+      <a href="pages/about.html">Про нас</a>
+      <a href="pages/contact.html">Контакти</a>
+    </nav>
+    <button class="theme-toggle">Тема</button>
+  </header>
+
+  <main>
+    <h1>Вітаємо!</h1>
+
+    <section class="accordion">
+      <div class="accordion-item">
+        <div class="accordion-header">FAQ 1</div>
+        <div class="accordion-body">Відповідь 1</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">FAQ 2</div>
+        <div class="accordion-body">Відповідь 2</div>
+      </div>
+    </section>
+
+    <section>
+      <button class="filter-btn" data-category="all">Усі</button>
+      <button class="filter-btn" data-category="projects">Проєкти</button>
+      <button class="filter-btn" data-category="media">Медіа</button>
+
+      <div class="service-card" data-category="projects">Картка проєкту</div>
+      <div class="service-card" data-category="media">Картка медіа</div>
+    </section>
+
+    <button class="open-modal">Відкрити модальне</button>
+
+    <div class="modal">
+      <div class="modal-content">
+        <h2>Це модальне вікно</h2>
+        <button class="close-modal">×</button>
+        <form id="contact-form">
+          <input type="text" name="name" placeholder="Ваше ім'я">
+          <input type="email" name="email" placeholder="Ваш email">
+          <textarea name="message" placeholder="Ваше повідомлення..."></textarea>
+          <div class="char-counter">0 символи</div>
+          <div class="error-box"></div>
+          <button type="submit">Відправити</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <button class="back-to-top" hidden>Вгору</button>
+    <p>Тут пока пусто <span class="year"></span></p>
+  </footer>
+</body>
+</html>
